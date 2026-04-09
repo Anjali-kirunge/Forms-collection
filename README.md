@@ -53,7 +53,9 @@ This project showcases a collection of **multiple forms built using pure HTML an
 2. Open `index.html` in your browser
 
 ## 📸 Preview
-*(Add screenshots for better presentation)*
+<img width="1763" height="1095" alt="image" src="https://github.com/user-attachments/assets/185d5825-2f38-4b3d-a456-30d65a632f42" />
+
+
 
 ## 💡 Future Improvements
 - Add form validation using JavaScript
